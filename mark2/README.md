@@ -6,7 +6,7 @@ Mark 2 is a full redesign of the arm around one idea: **every loaded joint gets 
 |:---:|:---:|
 | <img src="images/mark2_assembly_front.png" width="420"> | <img src="images/mark2_assembly_back.png" width="420"> |
 
-> **Status:** CAD complete and fit-checked in software. Gearboxes, base, shoulder and forearm have been printed and test-fitted, and the fixes from that are already in these files (see the [design log](docs/design-log.md)). Fits are checked against the real part meshes (`cad/verify.py`); part masses are CAD estimates until weighed.
+> **Status:** CAD complete and fit-checked in software. Every part has been printed, and the fixes found while test-fitting are already in these files (see the [design log](docs/design-log.md)). Assembly is in progress. Fits are checked against the real part meshes (`cad/verify.py`); part masses are CAD estimates until weighed.
 
 ---
 

@@ -1,4 +1,4 @@
-# Desktop Robotic Arm (6dof-robotic-arm)
+# Desktop Robotic Arm
 
 A self-directed desktop robotic arm built from scratch: mechanical design, 3D printing, hardware integration, and planned autonomous pick-and-place with ROS2 and machine learning.
 
@@ -38,7 +38,8 @@ The first design put a NEMA 17 directly on each of six joints. Working the loads
 |-------|--------|
 | Mark 1 CAD | Retired (torque) |
 | Mark 2 CAD (Python, parametric) | Complete, fit-checked in software |
-| Mark 2 printing and test fit | In progress (gearboxes, base, shoulder and forearm printed; fixes folded back into the CAD) |
+| Mark 2 printing | Complete (all parts printed; test-fit fixes folded back into the CAD) |
+| Mark 2 assembly | In progress |
 | Motor wiring and Arduino control | Planned |
 | ROS2 integration | Planned |
 | Computer vision (YOLOv8) | Planned |
@@ -96,7 +97,7 @@ Arduino Mega (low-level)
 ## Repository structure
 
 ```
-6dof-robotic-arm/
+desktop-robotic-arm/
 ├── README.md                 this file
 ├── mark2/                    current design
 │   ├── README.md             overview, joints, parts
