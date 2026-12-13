@@ -1,0 +1,7 @@
+part,mass_g,com_from_elbow_mm,com_from_shoulder_mm,elbow_Nm,shoulder_Nm,source
+Upper arm link,150.0,,88.0,0.0,0.129,"CAD estimate, PETG 3 walls / 15 % infill"
+Elbow NEMA 17 + gearbox + keeper,442.0,0.0,190.0,0.0,0.824,motor ~305 g (3-pack weight / 3) + gearbox ~123 g + keeper ~14 g
+Forearm link,114.0,48.972,239.0,0.055,0.267,CAD estimate
+Wrist NEMA 11,80.0,139.0,329.0,0.109,0.258,weighed
+Gripper + SG90 + screws,65.0,214.0,404.0,0.136,0.258,CAD estimate
+Object (payload),100.0,243.0,433.0,0.238,0.425,"design payload, held mid-finger"
