@@ -48,9 +48,9 @@ The first design put a NEMA 17 directly on each of six joints. Working the loads
 ## Hardware stack (Mark 2)
 
 ### Mechanical
-- **CAD:** Fusion 360 (Mark 1) and parametric Python with [manifold3d](https://github.com/elalish/manifold) (Mark 2: every part is generated, exported and fit-checked by script)
+- **CAD:** Fusion 360 and parametric Python with [manifold3d](https://github.com/elalish/manifold) 
 - **3D printer:** Bambu Lab P1S
-- **Filament:** PETG for load-bearing parts
+- **Filament:** PLA for all parts
 - **Fasteners:** M3 and M2.5 screws only
 
 ### Electronics and motion
