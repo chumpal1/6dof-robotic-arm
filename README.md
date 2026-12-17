@@ -16,7 +16,7 @@ The project is on its second design. **[Mark 2](mark2/README.md)** is the curren
 | Drive | 4x NEMA 17 through printed 16:1 planetary gearboxes (2 at the shoulder), NEMA 11 wrist, SG90 gripper |
 | Reach | ~455 mm from the shoulder axis to the fingertips; 100 g design payload |
 | Range | base 360 deg, shoulder +/-105 deg, elbow +/-130 deg, wrist continuous |
-| Material | ~1.6 kg PETG, no supports, no bearings or bought gearboxes |
+| Material | ~1.6 kg PLA, no supports, no bearings or bought gearboxes |
 
 **Start here:** [Mark 2 overview](mark2/README.md) · [calculations](mark2/docs/calculations.md) · [BOM, printing and assembly](mark2/docs/assembly.md) · [design log](mark2/docs/design-log.md) · [STL files](mark2/stl)
 

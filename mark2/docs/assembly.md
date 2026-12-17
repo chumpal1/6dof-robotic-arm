@@ -8,19 +8,19 @@
 
 | File | Qty | Filament (est.) | Settings |
 |---|---:|---:|---|
-| `stl/gearbox/housing.stl` | 4 | 60 g each | PETG, 4 walls, 30 % infill |
-| `stl/gearbox/lid.stl` | 4 | 17 g | PETG, 4 walls, 30 % infill |
-| `stl/gearbox/sun1_motor.stl` | 4 | 3 g | PETG, 100 % infill, 0.12-0.16 mm layers |
+| `stl/gearbox/housing.stl` | 4 | 60 g each | PLA, 4 walls, 30 % infill |
+| `stl/gearbox/lid.stl` | 4 | 17 g | PLA, 4 walls, 30 % infill |
+| `stl/gearbox/sun1_motor.stl` | 4 | 3 g | PLA, 100 % infill, 0.12-0.16 mm layers |
 | `stl/gearbox/sun2.stl` | 4 | 4 g | as above |
 | `stl/gearbox/planet_print6.stl` | **24** | 2.6 g | as above |
 | `stl/gearbox/carrier1.stl` | 4 | 10 g | as above |
 | `stl/gearbox/carrier2.stl` | 4 | 9 g | as above |
 | `stl/gearbox/output.stl` | 4 | 5.5 g | as above |
-| `stl/base_shoulder/base.stl` | 1 | ~320 g | PETG, 4 walls, 20 % gyroid, 0.2 mm |
+| `stl/base_shoulder/base.stl` | 1 | ~320 g | PLA, 4 walls, 20 % gyroid, 0.2 mm |
 | `stl/base_shoulder/shoulder_turntable.stl` | 1 | ~290 g | as above |
 | `stl/base_shoulder/retainer_segment_print3.stl` | 3 | 25 g | as above |
 | `stl/base_shoulder/shoulder_keeper_print2.stl` | 2 | 16 g | as above |
-| `stl/arm/upper_arm.stl` | 1 | ~150 g | PETG, **3 walls, 15 % gyroid** (keep links light) |
+| `stl/arm/upper_arm.stl` | 1 | ~150 g | PLA, **3 walls, 15 % gyroid** (keep links light) |
 | `stl/arm/forearm.stl` | 1 | ~115 g | as above |
 | `stl/arm/elbow_keeper.stl` | 1 | 15 g | 4 walls, 20 % |
 | `stl/gripper/*` | 1 set | ~60 g | as previously printed. These are exported in their assembled positions, so lay each one flat in the slicer |

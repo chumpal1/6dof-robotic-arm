@@ -23,7 +23,7 @@ OBJECT_G = 100.0
 
 # name, mass (g), CoM from elbow (mm, None = not outboard of elbow), CoM from shoulder (mm), source
 parts = [
-    ('Upper arm link',                 150.0, None,                          0.463 * L1, 'CAD estimate, PETG 3 walls / 15 % infill'),
+    ('Upper arm link',                 150.0, None,                          0.463 * L1, 'CAD estimate, PLA 3 walls / 15 % infill'),
     ('Elbow NEMA 17 + gearbox + keeper', 442.0, 0.0,                         L1,         'motor ~305 g (3-pack weight / 3) + gearbox ~123 g + keeper ~14 g'),
     ('Forearm link',                   114.0, 0.308 * L2,                    None,       'CAD estimate'),
     ('Wrist NEMA 11',                   80.0, L2 - 20,                       None,       'weighed'),

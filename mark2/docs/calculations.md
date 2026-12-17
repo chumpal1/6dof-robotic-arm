@@ -87,8 +87,8 @@ Weight-trimming alone could not close this gap: with the links shortened and the
 **Load check at the worst case** (one shoulder gearbox at SF 2: 4.32 / 2 = 2.16 N·m output):
 
 - Stage-2 carrier: 2.16 N·m at an 18 mm planet radius = 120 N, shared by 3 planets = 40 N per planet, ~20 N tangential per mesh.
-- Tooth bending (Lewis): σ = F / (b·m·Y) = 20 / (10 x 1.5 x 0.28) ≈ **4.8 MPa** against ~40-50 MPa for PLA/PETG.
-- Planet pin bending: 40 N at mid-face (5 mm) = 200 N·mm on a 6 mm pin (Z = 21.2 mm³) ≈ **9.4 MPa**. Pins print upright, so layer adhesion is the weak direction; this is why the carriers should be printed at 100 % infill in PETG.
+- Tooth bending (Lewis): σ = F / (b·m·Y) = 20 / (10 x 1.5 x 0.28) ≈ **4.8 MPa** against ~40-50 MPa for PLA.
+- Planet pin bending: 40 N at mid-face (5 mm) = 200 N·mm on a 6 mm pin (Z = 21.2 mm³) ≈ **9.4 MPa**. Pins print upright, so layer adhesion is the weak direction; this is why the carriers should be printed at 100 % infill in PLA.
 
 **Verified in software** (`cad/verify.py`): no part overlaps when assembled, and both stages turn through a full tooth cycle with the correct planetary kinematics (sun 4c, carrier c, planet spin -3c) with zero interference.
 
